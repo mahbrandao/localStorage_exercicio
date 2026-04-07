@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <form>
+        <h1 style="font-weight: 600; margin-bottom: 20px;">Criar Conta</h1>
+
+        <div class="inputs">
+            <p>Nome Completo</p>
+            <input id="nome" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" type="text" required>
+        </div>
+
+        <div class="inputs">
+            <p>Email</p>
+            <input id="email" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" type="email" required>
+        </div>
+
+        <div class="inputs">
+            <p>Senha</p>
+            <input id="senha" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" type="password" required>
+        </div>
+
+        <div class="inputs">
+            <p>Tipo de Usuário</p>
+            <select id="tipoUser" name="tipoUsuario" style="padding: 5px; font-size: 15px; border-radius: 10px; border: 1px #000000 solid;">
+                <option value="comum">Comum</option>
+                <option value="admin">Administrador</option>
+            </select>
+        </div>
+
+        <button id="btnCadastro">Cadastrar</button>
+
+        <a style="font-size: 1.1rem; margin-top: 20px; color: pink;" href="pages/login.html">Já tem uma conta? Faça login</a>
+    </form>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
